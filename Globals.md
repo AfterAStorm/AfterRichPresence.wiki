@@ -33,3 +33,5 @@ Table
 `position` - The current position in the media (in seconds)
 
 `length` - The current length of the media (in seconds)
+
+> Can be nil if trigger isn't MediaUpdated
