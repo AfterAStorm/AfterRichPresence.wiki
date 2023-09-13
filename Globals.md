@@ -35,4 +35,5 @@ Table
 `length` - The current length of the media (in seconds)
 
 > Can be nil if trigger isn't MediaUpdated
+
 > It gathers this information from WinRT media controls
